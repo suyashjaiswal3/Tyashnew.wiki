@@ -1,0 +1,6 @@
+Although the announcement for a new docuseries produced by John Cena and announced for[John Cena bringing new reality show ‘WWE: Recruits’ to Roku](https://tyashnews.com/john-cena-bringing-new-reality-show-wwe-recruits-to-roku/) Roku today (April 6) may have been in the works prior to the recent news about WWE’s future with Endeavor, it appears to follow a similar strategy as “the UFC playbook” that Vince McMahon’s new
+bosses intend to employ for WWE moving forward. Titled WWE: Recruits, the show will track a group of aspiring WWE Superstars on their journey to achieve their dreams. While the concept may bring to mind Tough Enough, a reality competition show that has undergone several changes over the last two decades, this eight-part series appears to lean more towards a documentary style rather than
+
+the format of The Challenge. Production is already underway, with footage captured last week during WrestleMania 39. While there is no designated host, several notable figures are set to make appearances, including Triple H, Big E, Ric Flair, Shawn Michaels, Bianca Belair, and Cena himself.
+
+Notably, all but Flair have ties to WWE’s developmental program, suggesting that Recruits will focus more on the real-life path towards a career with WWE rather than manufactured TV challenges.
